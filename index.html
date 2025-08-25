@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dulces Mexicanos</title>
+  <link rel="stylesheet" href="estilo.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/13973f54609079.Y3JvcCwxMDAyLDc4NCwwLDI5.png" alt="La Dulcería" class="brand-logo" />
+        <span class="brand-text">dulces mexicanos</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#novedades">Novedades</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#sobre-nosotros">Sobre</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="searchBtn" class="icon-btn" aria-label="Buscar">🔍</button>
+        <a class="btn-outline" href="login.html">Iniciar sesión</a>
+        <button id="cartBtn" class="cart-btn">🧺 <span id="cartCount">0</span></button>
+        <button class="burger" id="burger" aria-label="Menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Sabores auténticos de México</h1>
+          <p>Encuentra Vero Mix Banda Fuego, Pulparito de Mango, Lucas Muecas de Tamarindo, Picafresas y Barriletes Enchilados — dulces tradicionales con un toque moderno.</p>
+          <div class="hero-cta">
+            <a href="#productos" class="btn-primary">Explorar productos</a>
+            <a href="#novedades" class="btn-ghost">Ver ofertas</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div id="heroCarousel" class="carousel">
+            <button class="carousel-prev" aria-label="Anterior">‹</button>
+            <div class="carousel-track" data-index="0">
+              <img src="https://i.ebayimg.com/images/g/hbUAAeSwsb5ofoyF/s-l1200.png" alt="Vero Mix Banda Fuego" id="Vero"/>
+              <img src="https://www.cachina.eu/cdn/shop/products/IMG_1983.jpg?v=1646833600" alt="Pulparito de Mango"/>
+              <img src="https://americanuncle.es/cdn/shop/files/Lucas-Muecas-Tamarindo-24g.jpg?v=1721295367&width=900" alt="Lucas Muecas de Tamarindo"/>
+              <img src="https://mexicomagico.de/cdn/shop/files/picafresa.jpg?v=1731932901" alt="Picafresas"/>
+              <img src="https://k21market.com/wp-content/uploads/2024/07/Chupetin-Sabor-Tamarindo-y-Mango-Pelon-Peloneta-21g_Mesa-de-trabajo-1.png" alt="Pelon peloneta"/>
+            </div>
+            <button class="carousel-next" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="productos" id="productos">
+    <div class="producto">
+      <img src="https://cdn11.bigcommerce.com/s-k2eyh8/images/stencil/original/image-manager/mexican-candy-vero-mix-banda-fuego-72810.jpg " alt="Vero Mix Banda Fuego">
+      <div class="producto-info">
+        <h3>Vero Mix Banda Fuego</h3>
+        <p>
+            <span class="precio-original">$5.300 COP</span><br>
+            <span class="precio-oferta">$4.500 COP</span>
+        </p>
+        <a href="#" class="btn">Agregar al Carrito</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://tiendadelarosa.com/cdn/shop/products/Disenosintitulo-2021-05-21T135653.351_900x.png?v=1621905417 " alt="Pulparito de Mango">
+      <div class="producto-info">
+        <h3>Pulparito de Mango</h3>
+        <p>
+            <span class="precio-original">$4.999 COP</span><br>
+              <span class="precio-oferta">$4.100 COP</span>
+        </p>
+        <a href="#" class="btn">Agregar al Carrito</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://cdn.storeden.net/secache/6630e657be7ea03c55b7a0c2" alt="Lucas Muecas de Tamarindo">
+      <div class="producto-info">
+        <h3>Lucas Muecas de Tamarindo</h3>
+        <p>
+            <span class="precio-original">$12.000 COP</span><br>
+              <span class="precio-oferta">$11.000 COP</span>
+        </p>
+        <a href="#" class="btn">Agregar al Carrito</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://i5.walmartimages.com.mx/samsmx/images/product-images/img_large/000711578-2l.jpg" alt="Picafresas">
+      <div class="producto-info">
+        <h3>Picafresas</h3>
+        <p>
+            <span class="precio-original">$1.800 COP</span><br>
+              <span class="precio-oferta">$1.500 COP</span>
+        </p>
+        <a href="#" class="btn">Agregar al Carrito</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://k21market.com/wp-content/uploads/2024/07/Chupetin-Sabor-Tamarindo-y-Mango-Pelon-Peloneta-21g_Mesa-de-trabajo-1.png" alt="Pelon peloneta">
+      <div class="producto-info">
+        <h3>Pelon peloneta</h3>
+        <p>
+            <span class="precio-original">$5.900 COP</span><br>
+              <span class="precio-oferta">$5.500 COP</span>
+        </p>
+        <a href="#" class="btn">Agregar al Carrito</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dulces Mexicanos | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Modal Login -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>La Dulcería</strong>
+        <p>Auténticos dulces mexicanos • Envíos rápidos</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </nav>
+      <div>
+        <small>© <span id="year"></span> La Dulcería</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js.js" defer></script>
+</body>
+</html>
